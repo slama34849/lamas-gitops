@@ -6,9 +6,9 @@ metadata:
 spec:
   project: default
   source:
-    repoURL: https://github.com/slama34849/kube.git
+    repoURL: https://github.com/slama34849/lamas-gitops.git
     targetRevision: main      # branch to watch
-    path: charts/hello        # Argo sees Chart.yaml here and renders it with Helm
+    path: kube-app/charts/hello        # Argo sees Chart.yaml here and renders it with Helm
     helm:
       valueFiles:
         - values.yaml

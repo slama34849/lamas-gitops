@@ -107,12 +107,7 @@ kubectl create namespace argocd
 kubectl apply -n argocd --server-side -f https://raw.githubusercontent.com/argoproj/argo-cd/stable/manifests/install.yaml
 ```
 
-Before applying the Application, set `repoURL` and `path` in `argocd/hello-app.yaml` to your repository. For this one:
-
-```yaml
-repoURL: https://github.com/slama34849/lamas-gitops.git
-path: kube-app/charts/hello
-```
+Then deploy the Application. It watches `kube-app/charts/hello` in this repository, so if you fork it, change `repoURL` in `argocd/hello-app.yaml` first.
 
 ```bash
 kubectl apply -f argocd/hello-app.yaml
