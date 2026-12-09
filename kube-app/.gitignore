@@ -1,0 +1,4 @@
+node_modules/
+hello-secret.yaml
+hello-pod.yaml
+notes
